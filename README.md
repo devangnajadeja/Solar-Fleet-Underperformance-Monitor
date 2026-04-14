@@ -20,6 +20,5 @@ Two solar plants in India, 34 days of 15-minute interval readings, covering 44 i
 
 After running the pipeline on the full 34-day dataset:
 
-- Ingested ~138,000 generation records and ~6,400 weather records in under 30 seconds.
 - Flagged consistent underperformance on a small number of inverters in both plants — visible as flat lines in the drill-down view while peer inverters ramp normally through the day.
 - Fleet-wide daylight-hour flag rate averaged around 3–5% on typical days, spiking on days with partial cloud cover that affected only one side of a plant (a known limitation of peer comparison on spatially distributed plants).
